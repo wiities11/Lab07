@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Send Message (POST)</title>
+  </head>
+
+  <body>
+    <!-- Centered Card -->
+    <div class="min-h-screen flex items-center justify-center bg-purple-200">
+      <div class="bg-pink-100 p-8 rounded-xl shadow-lg w-full max-w-md">
+
+        <h1 class="text-2xl font-bold mb-6 text-center text-purple-700">
+          Send Message (POST)
+        </h1>
+
+        <input
+          id="msg"
+          type="text"
+          placeholder="Type a message..."
+          class="w-full border-2 border-purple-300 p-2 rounded-lg mb-4 bg-yellow-100 text-purple-900"
+        />
+
+        <button
+          id="btnSend"
+          class="w-full bg-yellow-400 text-purple-900 py-2 px-4 rounded-lg hover:bg-yellow-500 mb-4 font-semibold"
+        >
+          Send
+        </button>
+
+        <div id="status" class="text-purple-800 mb-4 font-medium">
+          Status: Idle
+        </div>
+
+        <div
+          id="output"
+          class="bg-yellow-100 p-4 rounded-lg border-2 border-purple-300 whitespace-pre-wrap text-purple-900"
+        >
+        </div>
+
+        <div class="flex space-x-2 mt-4">
+          <button
+            id="btnClear"
+            class="flex-1 bg-pink-400 text-purple-900 py-2 px-4 rounded-lg hover:bg-pink-500 font-semibold"
+          >
+            Clear
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- JS -->
+    <script src="./app.js" defer></script>
+  </body>
+</html>
